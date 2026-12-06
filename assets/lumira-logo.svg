@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 96" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA</title>
+  <desc id="desc">LUMIRA primary logo: an architectural L monogram and a widely spaced geometric wordmark.</desc>
+  <g transform="translate(6 4) scale(.9)" fill="#233B32">
+    <path d="M13 15h14v52h54v13H13V15Z"/>
+    <path d="M70 15h13v13H70z"/>
+  </g>
+  <g transform="translate(117 25)" fill="none" stroke="#233B32" stroke-width="5.2" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M0 0v42h18"/>
+    <path d="M40 0v27c0 11 5 17 14 17s14-6 14-17V0"/>
+    <path d="M92 44V0l17 27 17-27v44"/>
+    <path d="M150 0v44"/>
+    <path d="M174 44V0h13c14 0 14 20 0 20h-13m14 0 17 24"/>
+    <path d="M216 44 230 0l14 44m-24-15h20"/>
+  </g>
+</svg>

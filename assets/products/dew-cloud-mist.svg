@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1600" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA Dew Cloud Mist — packaging concept</title>
+  <desc id="desc">Frosted glass face mist floating in a pale sage atmosphere with soft clouds and water droplets.</desc>
+  <defs>
+    <linearGradient id="bg" x2=".7" y2="1"><stop stop-color="#EDF2E8"/><stop offset=".45" stop-color="#C9D7C9"/><stop offset="1" stop-color="#819785"/></linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop stop-color="#FFFDEB" stop-opacity=".9"/><stop offset="1" stop-color="#FFFDEB" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x2="1"><stop stop-color="#AEC1B2"/><stop offset=".15" stop-color="#EDF2E7"/><stop offset=".3" stop-color="#C4D4C5"/><stop offset=".62" stop-color="#8CA08F"/><stop offset=".83" stop-color="#B5C7B7"/><stop offset="1" stop-color="#6E8272"/></linearGradient>
+    <linearGradient id="water" x2=".4" y2="1"><stop stop-color="#E7F1E4"/><stop offset=".65" stop-color="#B2C8B4"/><stop offset="1" stop-color="#829D88"/></linearGradient>
+    <linearGradient id="metal" x2="1"><stop stop-color="#39493C"/><stop offset=".3" stop-color="#8CA090"/><stop offset=".53" stop-color="#D4E0D2"/><stop offset=".78" stop-color="#697D6C"/><stop offset="1" stop-color="#2E3C31"/></linearGradient>
+    <linearGradient id="floor" x2=".5" y2="1"><stop stop-color="#DCE8DB"/><stop offset=".5" stop-color="#A8BBA8"/><stop offset="1" stop-color="#667B69"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="38"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="shadow" x="-100%" y="-80%" width="300%" height="260%"><feGaussianBlur in="SourceAlpha" stdDeviation="20"/><feOffset dx="28" dy="40"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .04"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1400" height="1600" fill="url(#bg)"/>
+  <circle cx="420" cy="290" r="440" fill="url(#sun)"/>
+  <circle cx="1090" cy="820" r="530" fill="#F3F8ED" opacity=".23" filter="url(#blur)"/>
+  <path d="M120 300c240-210 420-208 660-26 211 160 331 153 620 10v-284H0v400c42-32 78-62 120-100Z" fill="#F6FAF0" opacity=".3" filter="url(#soft)"/>
+  <path d="M0 0h330L0 690Z" fill="#FFFCF0" opacity=".18"/>
+  <path d="M1180 0h220v900L960 1000Z" fill="#35503C" opacity=".06"/>
+  <ellipse cx="706" cy="1342" rx="510" ry="94" fill="#354C3A" opacity=".24" filter="url(#blur)"/>
+  <path d="M238 1120h930l78 314H142Z" fill="url(#floor)"/>
+  <ellipse cx="703" cy="1120" rx="465" ry="112" fill="#D8E4D4"/>
+  <ellipse cx="703" cy="1120" rx="465" ry="112" fill="none" stroke="#F7FCF0" stroke-opacity=".5" stroke-width="3"/>
+  <g filter="url(#shadow)">
+    <path d="M626 301h160v68H626z" fill="url(#metal)"/>
+    <path d="M663 223h84v84h-84z" fill="url(#metal)"/>
+    <path d="M696 185h18v42h-18z" fill="#617468"/>
+    <path d="M576 430c0-35 22-60 59-67h146c36 8 59 32 59 67v664c0 54-35 88-88 88H664c-53 0-88-34-88-88V430Z" fill="url(#glass)"/>
+    <ellipse cx="709" cy="432" rx="128" ry="33" fill="#E5F0E3"/>
+    <ellipse cx="709" cy="432" rx="100" ry="23" fill="#9CB3A0"/>
+    <path d="M594 457c0-17 14-28 35-31" fill="none" stroke="#FCFFF7" stroke-opacity=".72" stroke-width="12" stroke-linecap="round"/>
+    <path d="M602 467v594" stroke="#F9FFF4" stroke-opacity=".38" stroke-width="17" stroke-linecap="round"/>
+    <path d="M818 457v606" stroke="#526A58" stroke-opacity=".3" stroke-width="16" stroke-linecap="round"/>
+    <path d="M709 370v716" stroke="#FFFFFF" stroke-opacity=".17" stroke-width="6"/>
+    <path d="M584 700h250v382H584z" fill="#EAF0E5" opacity=".64"/>
+    <path d="M584 700h250v3H584z" fill="#F9FFF6" opacity=".8"/>
+    <g transform="translate(670 745) scale(.55)" fill="#395140">
+      <path d="M13 15h14v52h54v13H13V15Z"/>
+      <path d="M70 15h13v13H70z"/>
+    </g>
+    <text x="709" y="882" text-anchor="middle" fill="#2D4535" font-family="Georgia,serif" font-size="43" letter-spacing="9">LUMIRA</text>
+    <path d="M642 916h134" stroke="#66806C" stroke-opacity=".55"/>
+    <text x="709" y="960" text-anchor="middle" fill="#3F5846" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">DEW CLOUD MIST</text>
+    <text x="709" y="1006" text-anchor="middle" fill="#5D7663" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">HYDRATING FACE MIST / 100 ML</text>
+  </g>
+  <g fill="#F7FBF2" opacity=".55">
+    <circle cx="385" cy="490" r="5"/><circle cx="345" cy="576" r="3"/><circle cx="410" cy="660" r="7"/>
+    <circle cx="1050" cy="390" r="4"/><circle cx="1105" cy="520" r="7"/><circle cx="1000" cy="590" r="3"/>
+    <circle cx="895" cy="270" r="4"/><circle cx="470" cy="760" r="3"/>
+  </g>
+  <g fill="#415D49" font-family="Arial,sans-serif">
+    <text x="88" y="100" font-size="16" letter-spacing="7">LUMIRA / ATMOSPHERE STUDY 05</text>
+    <text x="88" y="147" font-size="11" letter-spacing="4" opacity=".65">THE DEW CLOUD EDITION</text>
+  </g>
+  <g transform="translate(96 1190)">
+    <rect width="3" height="170" fill="#2F4A38" opacity=".42"/>
+    <text x="28" y="40" fill="#2E4634" font-family="Georgia,serif" font-size="57" font-style="italic">Cloud, captured.</text>
+    <text x="30" y="83" fill="#3E5845" opacity=".69" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">A BREATH OF WATER FOR YOUR SKIN</text>
+  </g>
+  <rect width="1400" height="1600" filter="url(#grain)" opacity=".58"/>
+</svg>

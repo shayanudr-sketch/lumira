@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1600" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA Cleansing Balm — packaging concept</title>
+  <desc id="desc">Ivory cleansing balm jar with a forest-green lid, creamy texture and sculptural yellow studio background.</desc>
+  <defs>
+    <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#F8EBC5"/><stop offset=".48" stop-color="#E7CE99"/><stop offset="1" stop-color="#B8945C"/></linearGradient>
+    <radialGradient id="light" cx=".22" cy=".02" r=".9"><stop stop-color="#FFFEF1" stop-opacity=".9"/><stop offset="1" stop-color="#FFFEF1" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floor" x2=".4" y2="1"><stop stop-color="#F1DFB9"/><stop offset=".55" stop-color="#C9AC78"/><stop offset="1" stop-color="#9B794B"/></linearGradient>
+    <linearGradient id="jar" x2="1"><stop stop-color="#C6B89F"/><stop offset=".18" stop-color="#FBF6EA"/><stop offset=".48" stop-color="#E9DECD"/><stop offset=".78" stop-color="#CEBEA8"/><stop offset="1" stop-color="#9C8971"/></linearGradient>
+    <linearGradient id="lid" x2="1"><stop stop-color="#0D1D15"/><stop offset=".22" stop-color="#3C5543"/><stop offset=".5" stop-color="#203B2B"/><stop offset=".82" stop-color="#14261A"/><stop offset="1" stop-color="#08150D"/></linearGradient>
+    <linearGradient id="cream" x2=".6" y2="1"><stop stop-color="#FFFDF1"/><stop offset=".48" stop-color="#F2E7CF"/><stop offset=".78" stop-color="#D9C7A9"/><stop offset="1" stop-color="#B59C78"/></linearGradient>
+    <linearGradient id="gold" x2="1"><stop stop-color="#70512D"/><stop offset=".3" stop-color="#DCC08B"/><stop offset=".55" stop-color="#F2DEAE"/><stop offset=".8" stop-color="#A78350"/><stop offset="1" stop-color="#5B4124"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="31"/></filter>
+    <filter id="shadow" x="-80%" y="-70%" width="260%" height="260%"><feGaussianBlur in="SourceAlpha" stdDeviation="22"/><feOffset dx="34" dy="33"/><feComponentTransfer><feFuncA type="linear" slope=".27"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".76" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .045"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1400" height="1600" fill="url(#bg)"/>
+  <rect width="1400" height="1600" fill="url(#light)"/>
+  <path d="M0 0h430L0 830Z" fill="#FFF9E6" opacity=".18"/>
+  <path d="M1030 0h370v730L760 900Z" fill="#6C4F27" opacity=".08"/>
+  <circle cx="1130" cy="280" r="300" fill="none" stroke="#FFF8E6" stroke-opacity=".28" stroke-width="86"/>
+  <ellipse cx="700" cy="1350" rx="540" ry="98" fill="#6B4F28" opacity=".28" filter="url(#blur)"/>
+  <path d="M192 1100h1032l90 320H101Z" fill="url(#floor)"/>
+  <ellipse cx="704" cy="1100" rx="518" ry="127" fill="#EDD8AF"/>
+  <ellipse cx="704" cy="1100" rx="518" ry="127" fill="none" stroke="#FFF7E2" stroke-opacity=".4" stroke-width="3"/>
+  <path d="M1121 892c-54-90-20-175 71-220 57 84 35 174-71 220Z" fill="url(#cream)"/>
+  <path d="M190 1021c85-95 196-115 305-59-66 100-171 132-305 59Z" fill="url(#cream)"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(676 720) rotate(9 222 91)">
+      <path d="M0 0h444v151c0 48-47 78-96 78H99C50 229 0 199 0 151V0Z" fill="url(#lid)"/>
+      <ellipse cx="222" cy="0" rx="222" ry="64" fill="#3F5745"/>
+      <ellipse cx="222" cy="0" rx="201" ry="52" fill="#253E2D"/>
+      <path d="M31 48v119m28-103v118m325-113v111" stroke="#EDF3DF" stroke-opacity=".09" stroke-width="6"/>
+      <ellipse cx="222" cy="0" rx="178" ry="42" fill="none" stroke="#D6C08C" stroke-opacity=".4" stroke-width="2"/>
+    </g>
+    <g transform="translate(-36 0)">
+      <path d="M296 610h548v386c0 72-52 116-124 116H420c-72 0-124-44-124-116V610Z" fill="url(#jar)"/>
+      <ellipse cx="570" cy="610" rx="274" ry="76" fill="#F8F2E5"/>
+      <ellipse cx="570" cy="610" rx="247" ry="62" fill="none" stroke="#A48E6D" stroke-opacity=".22" stroke-width="3"/>
+      <path d="M319 690v251" stroke="#FFFDF2" stroke-opacity=".6" stroke-width="12" stroke-linecap="round"/>
+      <path d="M820 690v246" stroke="#6D5B44" stroke-opacity=".16" stroke-width="15" stroke-linecap="round"/>
+      <path d="M290 588h560v80c0 33-24 56-58 56H348c-34 0-58-23-58-56v-80Z" fill="url(#jar)"/>
+      <ellipse cx="570" cy="588" rx="280" ry="70" fill="#F9F3E6"/>
+      <path d="M300 660h540" stroke="url(#gold)" stroke-width="4" opacity=".55"/>
+      <g transform="translate(512 755) scale(.64)" fill="#233B32">
+        <path d="M13 15h14v52h54v13H13V15Z"/>
+        <path d="M70 15h13v13H70z"/>
+      </g>
+      <text x="574" y="882" text-anchor="middle" fill="#21372A" font-family="Georgia,serif" font-size="46" letter-spacing="8">LUMIRA</text>
+      <text x="574" y="937" text-anchor="middle" fill="#554934" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">CLEANSING BALM</text>
+      <text x="574" y="980" text-anchor="middle" fill="#6F614A" opacity=".8" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">MELT AWAY THE DAY / 90 ML</text>
+    </g>
+  </g>
+  <g fill="#3F442F" font-family="Arial,sans-serif">
+    <text x="88" y="100" font-size="16" letter-spacing="7">LUMIRA / TEXTURE STUDY 06</text>
+    <text x="88" y="147" font-size="11" letter-spacing="4" opacity=".62">THE SOFT RESET EDITION</text>
+  </g>
+  <g transform="translate(96 1210)">
+    <rect width="3" height="164" fill="#3A402D" opacity=".4"/>
+    <text x="28" y="43" fill="#38402D" font-family="Georgia,serif" font-size="61" font-style="italic">Melt into clean.</text>
+    <text x="30" y="86" fill="#4A5139" opacity=".68" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">A SOFT START TO EVERY EVENING</text>
+  </g>
+  <rect width="1400" height="1600" filter="url(#grain)" opacity=".56"/>
+</svg>

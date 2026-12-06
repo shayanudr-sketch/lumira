@@ -1,0 +1,21 @@
+:root {
+  /* LUMIRA core palette */
+  --lumira-forest: #233B32;
+  --lumira-ivory: #F6F1E8;
+  --lumira-sage: #8FA38D;
+  --lumira-petal: #D6A29A;
+  --lumira-honey: #C69B61;
+  --lumira-ink: #17251F;
+  --lumira-white: #FFFDFC;
+
+  /* Type: Yekan Bakh (licensed); the site falls back to the official Yekan web font */
+  --lumira-font-fa: "Yekan Bakh", "Yekan", Tahoma, sans-serif;
+  --lumira-font-display: "Cormorant Garamond", Georgia, serif;
+  --lumira-font-latin: "Manrope", Arial, sans-serif;
+
+  /* Reusable layout values */
+  --lumira-radius-small: 12px;
+  --lumira-radius-medium: 28px;
+  --lumira-radius-organic: 48% 52% 46% 54% / 58% 42% 58% 42%;
+  --lumira-space-unit: 8px;
+}

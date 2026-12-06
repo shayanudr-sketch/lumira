@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112019">
+  <meta name="description" content="فروشگاه لومیرا؛ همهٔ محصولات رنگ، مراقبت پوست و میست اورگانیک.">
+  <title>فروشگاه | LUMIRA</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+
+  <header class="site-header" data-header>
+    <div class="nav-frame">
+      <a class="brand" href="index.html" aria-label="لومیرا، صفحه اصلی">
+        <img src="assets/lumira-logo.svg" alt="LUMIRA" width="430" height="96">
+      </a>
+      <nav class="desktop-nav" aria-label="ناوبری اصلی">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="shop.html" aria-current="page">فروشگاه</a>
+        <a href="about.html">درباره ما</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="bag-button" type="button" data-bag-button aria-label="بازکردن سبد خرید" aria-controls="cartDrawer" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.5 8.5h13l-1 12h-11l-1-12Z" stroke="currentColor" stroke-width="1.2"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span>سبد خرید</span>
+          <span class="cart-count" data-cart-count>۰</span>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="باز کردن منو" aria-controls="mobileMenu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-backdrop" data-menu-backdrop></div>
+  <div class="mobile-menu" id="mobileMenu" data-mobile-menu aria-hidden="true">
+    <nav class="mobile-nav" aria-label="ناوبری موبایل">
+      <a href="index.html">صفحه اصلی <span>01</span></a>
+      <a href="shop.html">فروشگاه <span>02</span></a>
+      <a href="about.html">درباره ما <span>03</span></a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <span>BOTANICAL BEAUTY / 2026</span>
+      <span>TEHRAN · IRAN</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="shell page-hero-grid">
+        <div class="page-hero-copy reveal">
+          <nav class="breadcrumb" aria-label="مسیر صفحه">
+            <a href="index.html">صفحه اصلی</a><span>/</span><span>فروشگاه</span>
+          </nav>
+          <p class="eyebrow">THE COMPLETE COLLECTION / 07</p>
+          <h1>همهٔ فرمول‌ها،<br><em>یک دنیای تازه.</em></h1>
+          <p>از رژلبی که با یک لایه رنگ پیدا می‌کند تا کرمی که صبح را سبک‌تر می‌کند؛ هفت فرمول برای لایه‌های کوچک و روزمرهٔ زیبایی.</p>
+        </div>
+        <div class="hero-fan" data-tilt aria-label="نمای سه‌بعدی محصولات شاخص">
+          <span class="fan-label">THE EDIT / 2026</span>
+          <figure class="fan-card fan-left">
+            <img src="assets/photos/serum-bottle.jpeg" alt="سرم صورت لومیرا" width="1179" height="1648">
+          </figure>
+          <figure class="fan-card fan-right">
+            <img src="assets/photos/cream-window.jpeg" alt="کرم لومیرا در نور پنجره" width="1179" height="868">
+          </figure>
+          <figure class="fan-card fan-main">
+            <img src="assets/photos/lipstick-gold.jpeg" alt="رژلب Lip Veil" width="1179" height="1153">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="collection">
+      <div class="shop-toolbar" data-toolbar>
+        <div class="shell toolbar-inner">
+          <div class="filter-list" role="group" aria-label="فیلتر محصولات">
+            <button class="filter-button" type="button" data-filter="all" aria-pressed="true">همه</button>
+            <button class="filter-button" type="button" data-filter="lips" aria-pressed="false">لب</button>
+            <button class="filter-button" type="button" data-filter="skin" aria-pressed="false">پوست</button>
+          </div>
+          <p class="result-count"><span data-visible-count>۷</span> محصول</p>
+        </div>
+      </div>
+
+      <div class="shell">
+        <div class="shop-intro reveal">
+          <h2>کلکسیون لومیرا</h2>
+          <p>همهٔ محصولاتی که برای رنگ، لطافت و آیین روزانه ساخته‌ایم؛ در یک نگاه.</p>
+        </div>
+
+        <div class="shop-grid">
+          <article class="product-card reveal" id="lip-veil" data-product-card data-category="lips" data-tilt>
+            <a class="product-media" data-quick-view href="#lip-veil" aria-label="Lip Veil">
+              <span class="product-badge">پرفروش</span>
+              <img src="assets/photos/lipstick-gold.jpeg" alt="رژلب Lip Veil لومیرا" width="1179" height="1153">
+              <span class="product-view">نمای نزدیک <span>←</span></span>
+              <span class="product-price">۴۸۰٬۰۰۰ <small>تومان</small></span>
+            </a>
+            <div class="product-body">
+              <div class="product-heading"><h3>Lip Veil</h3><span>رژ لب</span></div>
+              <p class="product-desc">رنگ مخملی با حس سبک؛ برای همان لب، کمی پرشورتر.</p>
+              <div class="product-bottom">
+                <button class="add-button" type="button" data-add-to-bag data-id="lip-veil" data-product="Lip Veil" data-price="480000" data-image="assets/photos/lipstick-gold.jpeg"><span data-add-label>افزودن به سبد</span><span class="plus">+</span></button>
+                <span class="product-link">LUMIRA / 01</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="botanical-tint" data-product-card data-category="lips" data-tilt>
+            <a class="product-media" data-quick-view href="#botanical-tint" aria-label="Botanical Tint">
+              <span class="product-badge">تازه رسیده</span>
+              <img src="assets/photos/serum-bottle.jpeg" alt="سرم صورت Botanical Tint لومیرا" width="1179" height="1648" loading="lazy">
+              <span class="product-view">نمای نزدیک <span>←</span></span>
+              <span class="product-price">۳۹۰٬۰۰۰ <small>تومان</small></span>
+            </a>
+            <div class="product-body">
+              <div class="product-heading"><h3>Botanical Tint</h3><span>سرم صورت</span></div>
+              <p class="product-desc">یک قطره سبک برای آبرسانی؛ قابل لایه‌بندی و طبیعی.</p>
+              <div class="product-bottom">
+                <button class="add-button" type="button" data-add-to-bag data-id="botanical-tint" data-product="Botanical Tint" data-price="390000" data-image="assets/photos/serum-bottle.jpeg"><span data-add-label>افزودن به سبد</span><span class="plus">+</span></button>
+                <span class="product-link">LUMIRA / 02</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="second-skin-cream" data-product-card data-category="skin" data-tilt>
+            <a class="product-media" data-quick-view href="#second-skin-cream" aria-label="Second Skin Cream">
+              <span class="product-badge">انتخاب سردبیر</span>
+              <img src="assets/photos/cream-marble.jpeg" alt="کرم Second Skin Cream لومیرا" width="1179" height="1172" loading="lazy">
+              <span class="product-view">نمای نزدیک <span>←</span></span>
+              <span class="product-price">۶۲۰٬۰۰۰ <small>تومان</small></span>
+            </a>
+            <div class="product-body">
+              <div class="product-heading"><h3>Second Skin</h3><span>کرم آبرسان</span></div>
+              <p class="product-desc">آبرسانی سبک برای پوستی که نفس می‌کشد، نه پوشیده می‌شود.</p>
+              <div class="product-bottom">
+                <button class="add-button" type="button" data-add-to-bag data-id="second-skin-cream" data-product="Second Skin Cream" data-price="620000" data-image="assets/photos/cream-marble.jpeg"><span data-add-label>افزودن به سبد</span><span class="plus">+</span></button>
+                <span class="product-link">LUMIRA / 03</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="petal-face-oil" data-product-card data-category="skin" data-tilt>
+            <a class="product-media" data-quick-view href="#petal-face-oil" aria-label="Petal Face Oil">
+              <span class="product-badge">نسخهٔ شب</span>
+              <img src="assets/products/petal-face-oil.svg" alt="روغن صورت Petal Face Oil لومیرا" width="1400" height="1600" loading="lazy">
+              <span class="product-view">نمای نزدیک <span>←</span></span>
+              <span class="product-price">۵۹۰٬۰۰۰ <small>تومان</small></span>
+            </a>
+            <div class="product-body">
+              <div class="product-heading"><h3>Petal Face Oil</h3><span>روغن صورت</span></div>
+              <p class="product-desc">چند قطره سبک برای پایان روز؛ درخششی آرام، بدون سنگینی.</p>
+              <div class="product-bottom">
+                <button class="add-button" type="button" data-add-to-bag data-id="petal-face-oil" data-product="Petal Face Oil" data-price="590000" data-image="assets/products/petal-face-oil.svg"><span data-add-label>افزودن به سبد</span><span class="plus">+</span></button>
+                <span class="product-link">LUMIRA / 04</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="dew-cloud-mist" data-product-card data-category="skin" data-tilt>
+            <a class="product-media" data-quick-view href="#dew-cloud-mist" aria-label="Dew Cloud Mist">
+              <span class="product-badge">تازه رسیده</span>
+              <img src="assets/products/dew-cloud-mist.svg" alt="میست صورت Dew Cloud Mist لومیرا" width="1400" height="1600" loading="lazy">
+              <span class="product-view">نمای نزدیک <span>←</span></span>
+              <span class="product-price">۳۶۰٬۰۰۰ <small>تومان</small></span>
+            </a>
+            <div class="product-body">
+              <div class="product-heading"><h3>Dew Cloud Mist</h3><span>میست صورت</span></div>
+              <p class="product-desc">یک نفس آب برای پوست؛ در خانه، سر کار یا بین دو قرار.</p>
+              <div class="product-bottom">
+                <button class="add-button" type="button" data-add-to-bag data-id="dew-cloud-mist" data-product="Dew Cloud Mist" data-price="360000" data-image="assets/products/dew-cloud-mist.svg"><span data-add-label>افزودن به سبد</span><span class="plus">+</span></button>
+                <span class="product-link">LUMIRA / 05</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="cleansing-balm" data-product-card data-category="skin" data-tilt>
+            <a class="product-media" data-quick-view href="#cleansing-balm" aria-label="Cleansing Balm">
+              <span class="product-badge">آیین شب</span>
+              <img src="assets/products/cleansing-balm.svg" alt="بالم پاک‌کننده Cleansing Balm لومیرا" width="1400" height="1600" loading="lazy">
+              <span class="product-view">نمای نزدیک <span>←</span></span>
+              <span class="product-price">۴۴۰٬۰۰۰ <small>تومان</small></span>
+            </a>
+            <div class="product-body">
+              <div class="product-heading"><h3>Cleansing Balm</h3><span>بالم پاک‌کننده</span></div>
+              <p class="product-desc">بافتی نرم که روز را از روی پوست برمی‌دارد.</p>
+              <div class="product-bottom">
+                <button class="add-button" type="button" data-add-to-bag data-id="cleansing-balm" data-product="Cleansing Balm" data-price="440000" data-image="assets/products/cleansing-balm.svg"><span data-add-label>افزودن به سبد</span><span class="plus">+</span></button>
+                <span class="product-link">LUMIRA / 06</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="clay-bloom-mask" data-product-card data-category="skin" data-tilt>
+            <a class="product-media" data-quick-view href="#clay-bloom-mask" aria-label="Clay Bloom Mask">
+              <span class="product-badge">محبوب</span>
+              <img src="assets/products/clay-bloom-mask.svg" alt="ماسک صورت Clay Bloom Mask لومیرا" width="1400" height="1600" loading="lazy">
+              <span class="product-view">نمای نزدیک <span>←</span></span>
+              <span class="product-price">۵۲۰٬۰۰۰ <small>تومان</small></span>
+            </a>
+            <div class="product-body">
+              <div class="product-heading"><h3>Clay Bloom Mask</h3><span>ماسک صورت</span></div>
+              <p class="product-desc">یک آیین هفتگی با خاک رس و گل؛ برای شب‌های آرام‌تر.</p>
+              <div class="product-bottom">
+                <button class="add-button" type="button" data-add-to-bag data-id="clay-bloom-mask" data-product="Clay Bloom Mask" data-price="520000" data-image="assets/products/clay-bloom-mask.svg"><span data-add-label>افزودن به سبد</span><span class="plus">+</span></button>
+                <span class="product-link">LUMIRA / 07</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-promo">
+      <img class="shop-promo-bg" src="assets/photos/cream-window.jpeg" alt="" width="1179" height="868" loading="lazy">
+      <div class="shell shop-promo-inner">
+        <div class="shop-promo-copy reveal">
+          <p class="eyebrow">LAYER BY LAYER / 04</p>
+          <h2>رنگ را لایه‌لایه<br>کشف کن.</h2>
+          <p>لومیرا برای یک نتیجهٔ یک‌لایه ساخته نشده است. کم شروع کن، نفس بگیر و اجازه بده رنگ با پوستت هماهنگ شود؛ نه اینکه روی آن بنشیند.</p>
+          <a class="btn btn-light" href="#collection">انتخاب فرمول <span class="arrow">←</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-strip" aria-label="اصول انتخاب محصول">
+      <div class="shell info-grid">
+        <article class="info-item"><span>01</span><h3>پوستت را بشناس</h3><p>بین رنگ، مراقبت و میست، چیزی را انتخاب کن که به نیاز امروز پوستت نزدیک‌تر است.</p></article>
+        <article class="info-item"><span>02</span><h3>کم شروع کن</h3><p>برای رنگ، یک لایهٔ نازک اولین قدم است. لایه‌های بعدی را فقط اگر خودت خواستی اضافه کن.</p></article>
+        <article class="info-item"><span>03</span><h3>آیین خودت را بساز</h3><p>لومیرا یک نسخهٔ واحد برای همه ندارد؛ ترتیب محصولات را با روز و شب خودت هماهنگ کن.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="لومیرا، صفحه اصلی"><img src="assets/lumira-logo-light.svg" alt="LUMIRA" width="430" height="96"></a>
+          <p>آرایش اورگانیک با نگاهی تازه به زیبایی طبیعی. رنگ، نور و مراقبت برای چهره‌ای که همان خودت است.</p>
+        </div>
+        <div class="footer-col">
+          <h3>SHOP / 01</h3>
+          <a href="shop.html">همهٔ محصولات</a>
+          <a href="shop.html#lip-veil">رنگ لب</a>
+          <a href="shop.html#second-skin-cream">مراقبت پوست</a>
+        </div>
+        <div class="footer-col">
+          <h3>LUMIRA / 02</h3>
+          <a href="about.html">درباره ما</a>
+          <a href="brand-guide.md" download>راهنمای برند</a>
+          <a href="index.html#main">صفحه اصلی</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© ۲۰۲۶ LUMIRA · ALL RIGHTS RESERVED</span>
+        <span class="latin">BOTANICAL BEAUTY / TEHRAN</span>
+        <a href="index.html">بازگشت به بالا ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="product-dialog" data-product-dialog aria-labelledby="dialogName">
+    <div class="dialog-grid">
+      <figure class="dialog-media">
+        <img data-dialog-image src="assets/photos/lipstick-gold.jpeg" alt="" width="1179" height="1153">
+      </figure>
+      <div class="dialog-copy">
+        <button class="dialog-close" type="button" data-dialog-close aria-label="بستن جزئیات محصول">×</button>
+        <p class="eyebrow" data-dialog-type>THE COLLECTION</p>
+        <h2 id="dialogName" data-dialog-name>Lip Veil</h2>
+        <p class="dialog-desc" data-dialog-desc>رنگ مخملی با حس سبک.</p>
+        <div class="dialog-meta">
+          <span data-dialog-price>۴۸۰٬۰۰۰ تومان</span>
+          <button class="btn btn-dark" type="button" data-dialog-add>افزودن به سبد <span class="arrow">+</span></button>
+        </div>
+        <p class="dialog-note">این یک نمای نمایشی از محصول است؛ برای خرید واقعی، فروشگاه باید به درگاه پرداخت متصل شود.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="cart-backdrop" data-cart-backdrop></div>
+  <aside class="cart-drawer" id="cartDrawer" data-cart-drawer aria-hidden="true" aria-labelledby="cartTitle">
+    <div class="cart-head">
+      <div><p class="eyebrow">YOUR SELECTION</p><h2 id="cartTitle">سبد خرید</h2></div>
+      <button class="cart-close" type="button" data-cart-close aria-label="بستن سبد خرید">×</button>
+    </div>
+    <div class="cart-empty" data-cart-empty>
+      <div class="cart-empty-mark"><img src="assets/lumira-mark.svg" alt="" width="96" height="96"></div>
+      <h3>سبدت هنوز خالی است</h3>
+      <p>یک فرمول پیدا کن که به آیین تو شبیه باشد.</p>
+      <a class="btn btn-dark" href="#collection" data-cart-close>دیدن محصولات</a>
+    </div>
+    <div class="cart-list" data-cart-list></div>
+    <div class="cart-foot" data-cart-foot hidden>
+      <div class="cart-total"><span>جمع سفارش</span><strong data-cart-total>۰ تومان</strong></div>
+      <p class="cart-note">این فروشگاه یک نسخهٔ نمایشی است؛ پرداخت واقعی در آن فعال نیست.</p>
+      <button class="btn btn-dark cart-checkout" type="button" data-checkout aria-disabled="true">ادامهٔ خرید</button>
+    </div>
+  </aside>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="site.js"></script>
+</body>
+</html>

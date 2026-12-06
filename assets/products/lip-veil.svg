@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1600" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA Lip Veil — packaging concept</title>
+  <desc id="desc">Sculptural burgundy lipstick with a forest-green case on a warm studio plinth.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#DAB9B1"/><stop offset=".52" stop-color="#C8A29C"/><stop offset="1" stop-color="#8B6662"/></linearGradient>
+    <radialGradient id="light" cx=".2" cy=".1" r=".9"><stop stop-color="#FFF5ED" stop-opacity=".75"/><stop offset="1" stop-color="#FFF5ED" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stone" x2=".7" y2="1"><stop stop-color="#EED9D0"/><stop offset=".55" stop-color="#C1A097"/><stop offset="1" stop-color="#8C6C67"/></linearGradient>
+    <linearGradient id="green" x2="1"><stop stop-color="#0C1C16"/><stop offset=".18" stop-color="#314C3E"/><stop offset=".42" stop-color="#20382C"/><stop offset=".8" stop-color="#10251C"/><stop offset="1" stop-color="#081711"/></linearGradient>
+    <linearGradient id="gold" x2="1"><stop stop-color="#725331"/><stop offset=".25" stop-color="#D4B987"/><stop offset=".5" stop-color="#E7D3AB"/><stop offset=".72" stop-color="#A78553"/><stop offset="1" stop-color="#654729"/></linearGradient>
+    <linearGradient id="lip" x2="1" y2=".2"><stop stop-color="#622D35"/><stop offset=".34" stop-color="#AC6267"/><stop offset=".58" stop-color="#8E4953"/><stop offset="1" stop-color="#482029"/></linearGradient>
+    <linearGradient id="lipTop" x2="1" y2="1"><stop stop-color="#C47E7E"/><stop offset="1" stop-color="#71353D"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="shadow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur in="SourceAlpha" stdDeviation="19"/><feOffset dx="22" dy="32"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .045"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1400" height="1600" fill="url(#bg)"/>
+  <rect width="1400" height="1600" fill="url(#light)"/>
+  <path d="M0 0h500L0 990Z" fill="#FFF8F0" opacity=".15"/>
+  <path d="M1130 0h270v740L950 915Z" fill="#452F2D" opacity=".08"/>
+  <ellipse cx="725" cy="1310" rx="490" ry="90" fill="#4B3331" opacity=".32" filter="url(#soft)"/>
+  <path d="M300 1060h770l120 318H210Z" fill="url(#stone)"/>
+  <ellipse cx="685" cy="1060" rx="385" ry="108" fill="#E4C9BE"/>
+  <ellipse cx="685" cy="1060" rx="385" ry="108" fill="none" stroke="#FFF1E6" stroke-opacity=".35" stroke-width="3"/>
+  <g transform="translate(170 35) rotate(-14 710 760)" filter="url(#shadow)">
+    <ellipse cx="710" cy="1154" rx="148" ry="45" fill="#291F1C" opacity=".26"/>
+    <path d="M619 523h182v253H619z" fill="url(#green)"/>
+    <ellipse cx="710" cy="523" rx="91" ry="24" fill="#435B4C"/>
+    <path d="M643 330h134v232H643z" fill="url(#lip)"/>
+    <path d="M643 330c34-10 83-41 134-88v83c-47 33-89 39-134 40Z" fill="url(#lipTop)"/>
+    <path d="M653 345v190" stroke="#E7A4A3" stroke-opacity=".2" stroke-width="10" stroke-linecap="round"/>
+    <path d="M628 737h164v39H628z" fill="url(#gold)"/>
+    <ellipse cx="710" cy="737" rx="82" ry="19" fill="#D1B57F"/>
+    <path d="M589 755h242v405c0 31-22 54-54 54H643c-32 0-54-23-54-54V755Z" fill="url(#green)"/>
+    <ellipse cx="710" cy="755" rx="121" ry="31" fill="#485C4D"/>
+    <path d="M613 788v343" stroke="#F6F1E8" stroke-opacity=".09" stroke-width="7" stroke-linecap="round"/>
+    <path d="M799 795v323" stroke="#000" stroke-opacity=".27" stroke-width="8" stroke-linecap="round"/>
+    <text x="717" y="934" text-anchor="middle" fill="#F6F1E8" font-family="Georgia,serif" font-size="30" letter-spacing="6">LUMIRA</text>
+    <g transform="translate(687 844) scale(.34)" fill="#D2B989">
+      <path d="M13 15h14v52h54v13H13V15Z"/>
+      <path d="M70 15h13v13H70z"/>
+    </g>
+    <text x="710" y="1015" text-anchor="middle" fill="#D2B989" font-family="Arial,sans-serif" font-size="11" letter-spacing="4">LIP VEIL</text>
+    <text x="710" y="1040" text-anchor="middle" fill="#F6F1E8" opacity=".48" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">BOTANICAL COLOUR · 01</text>
+  </g>
+  <path d="M94 1460c82-106 122-231 160-349m-77 205c-68-9-108-43-129-103 65-2 113 34 129 103Zm29-93c-2-67 27-116 81-144 11 65-14 119-81 144Z" fill="none" stroke="#4F4237" stroke-width="5" opacity=".38"/>
+  <g fill="#F6F1E8" font-family="Arial,sans-serif" direction="ltr">
+    <text x="90" y="100" font-size="16" letter-spacing="7">LUMIRA / COLOUR STUDY 01</text>
+    <text x="90" y="148" font-size="11" letter-spacing="4" opacity=".7">THE BOTANICAL LIP VEIL</text>
+  </g>
+  <g transform="translate(97 1140)">
+    <rect width="3" height="175" fill="#F6F1E8" opacity=".5"/>
+    <text x="26" y="32" fill="#F6F1E8" font-family="Georgia,serif" font-size="52" font-style="italic">Petal, uncovered.</text>
+    <text x="29" y="75" fill="#F6F1E8" opacity=".68" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">RICH COLOUR. SOFT TOUCH.</text>
+  </g>
+  <rect width="1400" height="1600" filter="url(#grain)" opacity=".55"/>
+</svg>

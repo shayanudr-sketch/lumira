@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA botanical editorial banner</title>
+  <desc id="desc">Sculptural botanical beauty products in a warm peach dreamscape with oversized typography and arches.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#E5C1B0"/><stop offset=".5" stop-color="#D4A395"/><stop offset="1" stop-color="#9F6B65"/></linearGradient>
+    <radialGradient id="light" cx=".8" cy=".1" r=".9"><stop stop-color="#FFF5E8" stop-opacity=".8"/><stop offset="1" stop-color="#FFF5E8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="arch" x2="1" y2="1"><stop stop-color="#1A2E23"/><stop offset=".55" stop-color="#385441"/><stop offset="1" stop-color="#14241B"/></linearGradient>
+    <linearGradient id="bottle" x2="1"><stop stop-color="#10271C"/><stop offset=".2" stop-color="#496655"/><stop offset=".45" stop-color="#2E4B39"/><stop offset=".75" stop-color="#183122"/><stop offset="1" stop-color="#0B1A12"/></linearGradient>
+    <linearGradient id="glass" x2="1"><stop stop-color="#8B4E50"/><stop offset=".32" stop-color="#DDA0A1"/><stop offset=".65" stop-color="#A56364"/><stop offset="1" stop-color="#593235"/></linearGradient>
+    <linearGradient id="cream" x2=".5" y2="1"><stop stop-color="#FFF8E8"/><stop offset=".55" stop-color="#E7D6BD"/><stop offset="1" stop-color="#BEA587"/></linearGradient>
+    <linearGradient id="gold" x2="1"><stop stop-color="#75552E"/><stop offset=".3" stop-color="#D8BE8A"/><stop offset=".58" stop-color="#F4E3B9"/><stop offset=".8" stop-color="#A6834D"/><stop offset="1" stop-color="#5A4125"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="35"/></filter>
+    <filter id="shadow" x="-80%" y="-80%" width="260%" height="280%"><feGaussianBlur in="SourceAlpha" stdDeviation="24"/><feOffset dx="28" dy="35"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .05"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1800" height="1000" fill="url(#bg)"/>
+  <rect width="1800" height="1000" fill="url(#light)"/>
+  <text x="95" y="890" fill="#8B5E58" opacity=".16" font-family="Georgia,serif" font-size="250" letter-spacing="-10">BOTANICAL</text>
+  <path d="M0 0h420L0 820Z" fill="#FFEEDC" opacity=".1"/>
+  <path d="M1800 0h-380v730l380 190Z" fill="#663D39" opacity=".08"/>
+  <path d="M410 1020V405c0-163 135-283 310-283s310 120 310 283v615Z" fill="url(#arch)" opacity=".95"/>
+  <path d="M450 1020V415c0-139 115-247 270-247s270 108 270 247v605Z" fill="none" stroke="#F4D7C7" stroke-opacity=".13" stroke-width="3"/>
+  <ellipse cx="720" cy="940" rx="470" ry="85" fill="#3F2523" opacity=".28" filter="url(#blur)"/>
+  <circle cx="1470" cy="205" r="220" fill="#F2D39B" opacity=".38"/>
+  <circle cx="1470" cy="205" r="157" fill="none" stroke="#F7E5C1" stroke-opacity=".38" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <path d="M590 300h255v90H590z" fill="#17281D"/>
+    <path d="M635 220h164v98H635z" fill="#263B2D"/>
+    <path d="M552 424c0-29 24-55 59-61h213c35 6 59 32 59 61v430c0 55-40 88-98 88H650c-58 0-98-33-98-88V424Z" fill="url(#bottle)"/>
+    <ellipse cx="718" cy="428" rx="166" ry="37" fill="#526B59"/>
+    <path d="M576 466c1-20 16-34 39-37" fill="none" stroke="#F1F5E9" stroke-opacity=".38" stroke-width="12" stroke-linecap="round"/>
+    <path d="M578 470v387" stroke="#ECF4E5" stroke-opacity=".18" stroke-width="14"/>
+    <path d="M857 464v395" stroke="#07120B" stroke-opacity=".27" stroke-width="17"/>
+    <path d="M560 612h320v250H560z" fill="#E8DAC7" opacity=".91"/>
+    <g transform="translate(665 648) scale(.55)" fill="#2C4233">
+      <path d="M13 15h14v52h54v13H13V15Z"/>
+      <path d="M70 15h13v13H70z"/>
+    </g>
+    <text x="721" y="770" text-anchor="middle" fill="#2B4031" font-family="Georgia,serif" font-size="42" letter-spacing="8">LUMIRA</text>
+    <text x="720" y="820" text-anchor="middle" fill="#5E4B36" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">BOTANICAL FACE OIL</text>
+    <g transform="translate(930 660)">
+      <path d="M0 136h230v216c0 37-25 54-57 54H57c-32 0-57-17-57-54V136Z" fill="url(#cream)"/>
+      <ellipse cx="115" cy="136" rx="115" ry="38" fill="#F9F0DF"/>
+      <path d="M-9 100h248v62c0 24-17 39-41 39H32c-24 0-41-15-41-39v-62Z" fill="#253D2D"/>
+      <ellipse cx="115" cy="100" rx="124" ry="38" fill="#405846"/>
+      <text x="115" y="268" text-anchor="middle" fill="#2B4031" font-family="Georgia,serif" font-size="20" letter-spacing="5">LUMIRA</text>
+      <text x="115" y="300" text-anchor="middle" fill="#6B5540" font-family="Arial,sans-serif" font-size="8" letter-spacing="3">SECOND SKIN</text>
+    </g>
+    <g transform="translate(425 590) rotate(-11 80 220)">
+      <path d="M28 0h104v62H28z" fill="url(#gold)"/>
+      <path d="M48 62h64v290H48z" fill="url(#glass)"/>
+      <path d="M48 62h64v22H48z" fill="#F0CEC9" opacity=".5"/>
+      <path d="M60 78v264" stroke="#FFE7E1" stroke-opacity=".33" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g opacity=".7">
+    <path d="M1290 745c103-90 207-86 306 13-103 86-207 83-306-13Z" fill="#D59A8C"/>
+    <path d="M1180 850c-78-70-76-151 4-230 78 73 76 154-4 230Z" fill="#C98C81" opacity=".7"/>
+    <path d="M1020 165c-45-57-31-119 36-158 47 55 37 116-36 158Z" fill="#D5A395" opacity=".5"/>
+  </g>
+  <path d="M1050 1020c88-135 146-293 168-477m-91 275c-76-21-114-68-127-139 70 4 116 50 127 139Zm35-150c9-85 48-145 118-183 9 82-26 146-118 183Z" fill="none" stroke="#3C2E27" stroke-width="5" opacity=".23"/>
+  <rect width="1800" height="1000" filter="url(#grain)" opacity=".55"/>
+</svg>

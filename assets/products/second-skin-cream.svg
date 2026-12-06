@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1600" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA Second Skin Cream — packaging concept</title>
+  <desc id="desc">An ivory cream jar and lid on travertine, with an ivory cream ribbon and sculptural shadows.</desc>
+  <defs>
+    <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#E8DDC9"/><stop offset=".55" stop-color="#CDBCA0"/><stop offset="1" stop-color="#9F8D72"/></linearGradient>
+    <radialGradient id="light" cx=".18" cy=".05" r=".95"><stop stop-color="#FFFDF2" stop-opacity=".8"/><stop offset="1" stop-color="#FFFDF2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stone" x2=".4" y2="1"><stop stop-color="#E7DDC8"/><stop offset=".47" stop-color="#CDBB9E"/><stop offset="1" stop-color="#A18C70"/></linearGradient>
+    <linearGradient id="jar" x2="1"><stop stop-color="#BEB29C"/><stop offset=".18" stop-color="#F6F0E2"/><stop offset=".55" stop-color="#E4D9C5"/><stop offset=".86" stop-color="#B0A18B"/><stop offset="1" stop-color="#8C7C66"/></linearGradient>
+    <linearGradient id="cap" x2="1"><stop stop-color="#0E1E16"/><stop offset=".22" stop-color="#3F5746"/><stop offset=".5" stop-color="#253C2D"/><stop offset=".84" stop-color="#14261B"/><stop offset="1" stop-color="#0A160F"/></linearGradient>
+    <linearGradient id="cream" x2=".7" y2="1"><stop stop-color="#FFFDF0"/><stop offset=".42" stop-color="#EEE5D0"/><stop offset=".77" stop-color="#D5C5A9"/><stop offset="1" stop-color="#B6A184"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="shadow" x="-70%" y="-60%" width="250%" height="250%"><feGaussianBlur in="SourceAlpha" stdDeviation="24"/><feOffset dx="35" dy="30"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .045"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1400" height="1600" fill="url(#bg)"/>
+  <rect width="1400" height="1600" fill="url(#light)"/>
+  <circle cx="1300" cy="70" r="420" fill="none" stroke="#FAF2DE" stroke-opacity=".2" stroke-width="130"/>
+  <path d="M0 0h460L0 990Z" fill="#FFFAEA" opacity=".13"/>
+  <ellipse cx="705" cy="1330" rx="610" ry="86" fill="#68543C" opacity=".28" filter="url(#blur)"/>
+  <path d="M72 1068h1243l-94 343H0Z" fill="url(#stone)"/>
+  <ellipse cx="690" cy="1068" rx="622" ry="140" fill="#E1D5BD"/>
+  <g opacity=".1" stroke="#5F513C" stroke-width="2">
+    <path d="M86 1115c326-56 641 75 1096 21M46 1184c450-71 747 85 1160 30M157 1250c298-32 652 25 972-2" fill="none"/>
+  </g>
+  <path d="M67 926c144-47 239-42 333-3 91 37 129 68 270 50 129-16 186-50 290-23 71 19 97 78 56 113-44 38-121-15-222 16-151 46-224 70-380 11-111-43-211-42-325 2-68 26-121-16-109-67 7-36 35-83 87-99Z" fill="url(#cream)"/>
+  <path d="M91 949c179-49 261 87 403 84 156-4 220-93 371-56" fill="none" stroke="#FFFFF2" stroke-opacity=".7" stroke-width="17" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(664 780) rotate(12 235 93)">
+      <path d="M16 0h434v147c0 49-48 77-94 77H108C58 224 16 194 16 147V0Z" fill="url(#cap)"/>
+      <ellipse cx="233" cy="0" rx="217" ry="61" fill="#3F5745"/>
+      <ellipse cx="233" cy="0" rx="197" ry="49" fill="#243C2C"/>
+      <path d="M50 56v109m30-94v108m324-104v101" stroke="#ECF1DF" stroke-opacity=".09" stroke-width="7"/>
+      <ellipse cx="233" cy="0" rx="174" ry="38" fill="none" stroke="#D8C99C" stroke-opacity=".32" stroke-width="2"/>
+      <g transform="translate(213 -29)" fill="none" stroke="#D8C99C" stroke-width="3"><path d="M-20 0h8L0 17 12 0h8L3 25h-8Z"/><path d="M-7-6V-18h8V0"/></g>
+    </g>
+    <g transform="translate(-78 11)">
+      <path d="M354 653h466v347c0 71-59 107-116 107H470c-57 0-116-36-116-107V653Z" fill="url(#jar)"/>
+      <ellipse cx="587" cy="653" rx="233" ry="68" fill="#F2EBDC"/>
+      <path d="M380 734v242" stroke="#FFFDF3" stroke-opacity=".55" stroke-width="11" stroke-linecap="round"/>
+      <path d="M796 740v234" stroke="#625641" stroke-opacity=".17" stroke-width="13" stroke-linecap="round"/>
+      <path d="M343 627h488v88c0 33-21 55-51 55H394c-30 0-51-22-51-55v-88Z" fill="url(#jar)"/>
+      <ellipse cx="587" cy="627" rx="244" ry="64" fill="#F6F0E2"/>
+      <ellipse cx="587" cy="626" rx="221" ry="48" fill="none" stroke="#A59579" stroke-opacity=".19" stroke-width="3"/>
+      <path d="M352 690h470" stroke="#A79269" stroke-width="4" opacity=".6"/>
+      <text x="592" y="897" text-anchor="middle" fill="#233B32" font-family="Georgia,serif" font-size="43" letter-spacing="8">LUMIRA</text>
+      <g transform="translate(570 787) scale(.34)" fill="#8F744B">
+        <path d="M13 15h14v52h54v13H13V15Z"/>
+        <path d="M70 15h13v13H70z"/>
+      </g>
+      <text x="587" y="953" text-anchor="middle" fill="#695B44" font-family="Arial,sans-serif" font-size="13" letter-spacing="5">SECOND SKIN CREAM</text>
+      <text x="587" y="990" text-anchor="middle" fill="#695B44" opacity=".65" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">BOTANICAL COMPLEX / 50 ML</text>
+    </g>
+  </g>
+  <g fill="#374132" font-family="Arial,sans-serif">
+    <text x="88" y="98" font-size="16" letter-spacing="7">LUMIRA / TEXTURE STUDY 03</text>
+    <text x="88" y="145" font-size="11" letter-spacing="4" opacity=".68">THE SECOND SKIN COLLECTION</text>
+  </g>
+  <text x="990" y="122" text-anchor="middle" fill="#374132" opacity=".7" font-family="Georgia,serif" font-size="62" font-style="italic">Bare, but better.</text>
+  <rect width="1400" height="1600" filter="url(#grain)" opacity=".6"/>
+</svg>

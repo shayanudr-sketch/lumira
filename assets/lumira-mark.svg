@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA monogram</title>
+  <desc id="desc">A bold architectural L with a separate square of light.</desc>
+  <g fill="#233B32">
+    <path d="M13 15h14v52h54v13H13V15Z"/>
+    <path d="M70 15h13v13H70z"/>
+  </g>
+</svg>

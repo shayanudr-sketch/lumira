@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1600" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA Clay Bloom Mask — packaging concept</title>
+  <desc id="desc">Terracotta clay mask jar in a warm ochre scene with raw earth texture and dry botanical shadows.</desc>
+  <defs>
+    <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#DDA48A"/><stop offset=".5" stop-color="#B96C54"/><stop offset="1" stop-color="#673A31"/></linearGradient>
+    <radialGradient id="light" cx=".18" cy=".02" r=".9"><stop stop-color="#FFE8D2" stop-opacity=".8"/><stop offset="1" stop-color="#FFE8D2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floor" x2=".4" y2="1"><stop stop-color="#D49C7F"/><stop offset=".55" stop-color="#A86650"/><stop offset="1" stop-color="#6E4036"/></linearGradient>
+    <linearGradient id="jar" x2="1"><stop stop-color="#7C3D30"/><stop offset=".16" stop-color="#C77C5D"/><stop offset=".4" stop-color="#A95B46"/><stop offset=".7" stop-color="#7F4135"/><stop offset="1" stop-color="#4E2A26"/></linearGradient>
+    <linearGradient id="lid" x2="1"><stop stop-color="#101F16"/><stop offset=".24" stop-color="#445A43"/><stop offset=".52" stop-color="#263C2D"/><stop offset=".8" stop-color="#14251A"/><stop offset="1" stop-color="#09150C"/></linearGradient>
+    <linearGradient id="clay" x2=".7" y2="1"><stop stop-color="#E4B79B"/><stop offset=".42" stop-color="#C58B6D"/><stop offset=".72" stop-color="#A5644E"/><stop offset="1" stop-color="#7A4034"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="33"/></filter>
+    <filter id="shadow" x="-80%" y="-70%" width="250%" height="260%"><feGaussianBlur in="SourceAlpha" stdDeviation="23"/><feOffset dx="35" dy="31"/><feComponentTransfer><feFuncA type="linear" slope=".29"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .055"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1400" height="1600" fill="url(#bg)"/>
+  <rect width="1400" height="1600" fill="url(#light)"/>
+  <path d="M1080 0h320v1020L900 940Z" fill="#552D28" opacity=".15"/>
+  <path d="M0 0h380L0 870Z" fill="#FFE7D1" opacity=".13"/>
+  <g opacity=".18" stroke="#2F251D" stroke-width="9" fill="none">
+    <path d="M120 0c10 320 86 532 278 705M226 220c-98 9-169 54-209 137 96 27 171-4 209-137ZM258 395c8-123 69-199 183-229 5 120-55 202-183 229ZM320 520c83-71 169-74 260-14-82 75-170 78-260 14Z"/>
+    <path d="M1260 0c-40 280-130 480-305 620M1160 230c90-7 156 30 198 105-87 30-160 6-198-105Z"/>
+  </g>
+  <ellipse cx="700" cy="1350" rx="565" ry="100" fill="#3D2420" opacity=".35" filter="url(#blur)"/>
+  <path d="M162 1115h1058l91 315H90Z" fill="url(#floor)"/>
+  <ellipse cx="700" cy="1115" rx="529" ry="130" fill="#C5876C"/>
+  <ellipse cx="700" cy="1115" rx="529" ry="130" fill="none" stroke="#F2C7A8" stroke-opacity=".28" stroke-width="3"/>
+  <g opacity=".8">
+    <path d="M1010 958c95-83 191-79 283 14-96 78-192 76-283-14Z" fill="url(#clay)"/>
+    <path d="M1015 958c83-46 171-49 268-5" fill="none" stroke="#E9BBA0" stroke-opacity=".3" stroke-width="8"/>
+    <path d="M165 982c86-77 176-72 260 18-88 70-176 67-260-18Z" fill="url(#clay)" opacity=".63"/>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="translate(694 690) rotate(-8 220 87)">
+      <path d="M0 0h440v148c0 48-47 78-96 78H99C50 226 0 196 0 148V0Z" fill="url(#lid)"/>
+      <ellipse cx="220" cy="0" rx="220" ry="63" fill="#455A43"/>
+      <ellipse cx="220" cy="0" rx="199" ry="51" fill="#263E2D"/>
+      <path d="M29 50v112m28-99v115m324-112v110" stroke="#F5EDDB" stroke-opacity=".08" stroke-width="6"/>
+      <ellipse cx="220" cy="0" rx="176" ry="41" fill="none" stroke="#C59A77" stroke-opacity=".45" stroke-width="2"/>
+    </g>
+    <g transform="translate(-42 0)">
+      <path d="M286 595h558v400c0 73-52 116-125 116H417c-73 0-125-43-125-116V595Z" fill="url(#jar)"/>
+      <ellipse cx="565" cy="595" rx="279" ry="77" fill="#C78162"/>
+      <ellipse cx="565" cy="595" rx="250" ry="63" fill="none" stroke="#E9B397" stroke-opacity=".25" stroke-width="3"/>
+      <path d="M308 677v265" stroke="#FFE0C8" stroke-opacity=".24" stroke-width="14" stroke-linecap="round"/>
+      <path d="M819 674v262" stroke="#3A211D" stroke-opacity=".27" stroke-width="16" stroke-linecap="round"/>
+      <path d="M280 573h570v82c0 33-24 57-58 57H338c-34 0-58-24-58-57v-82Z" fill="url(#jar)"/>
+      <ellipse cx="565" cy="573" rx="285" ry="72" fill="#C27B5F"/>
+      <path d="M290 647h550" stroke="#E8B395" stroke-width="4" opacity=".36"/>
+      <g transform="translate(507 736) scale(.65)" fill="#F1DFCE">
+        <path d="M13 15h14v52h54v13H13V15Z"/>
+        <path d="M70 15h13v13H70z"/>
+      </g>
+      <text x="570" y="866" text-anchor="middle" fill="#F6E8D9" font-family="Georgia,serif" font-size="47" letter-spacing="8">LUMIRA</text>
+      <text x="570" y="925" text-anchor="middle" fill="#F7E5D4" opacity=".87" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">CLAY BLOOM MASK</text>
+      <text x="570" y="972" text-anchor="middle" fill="#F2D7C2" opacity=".58" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">MINERAL CLAY + ROSE / 75 ML</text>
+    </g>
+  </g>
+  <g fill="#FFE9D7" font-family="Arial,sans-serif">
+    <text x="88" y="100" font-size="16" letter-spacing="7">LUMIRA / EARTH STUDY 07</text>
+    <text x="88" y="147" font-size="11" letter-spacing="4" opacity=".65">THE CLAY BLOOM EDITION</text>
+  </g>
+  <g transform="translate(95 1208)">
+    <rect width="3" height="166" fill="#F6D6C1" opacity=".38"/>
+    <text x="28" y="43" fill="#FFEBDB" font-family="Georgia,serif" font-size="61" font-style="italic">Earth, awakened.</text>
+    <text x="30" y="86" fill="#FFE8D7" opacity=".61" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">A WEEKLY RITUAL FOR QUIET SKIN</text>
+  </g>
+  <rect width="1400" height="1600" filter="url(#grain)" opacity=".65"/>
+</svg>

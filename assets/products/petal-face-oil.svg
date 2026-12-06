@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1600" role="img" aria-labelledby="title desc">
+  <title id="title">LUMIRA Petal Face Oil — packaging concept</title>
+  <desc id="desc">Amber glass face-oil bottle in a burgundy editorial scene with floating petals and a sculptural stone plinth.</desc>
+  <defs>
+    <radialGradient id="bg" cx=".7" cy=".16" r="1"><stop stop-color="#9D5B5C"/><stop offset=".45" stop-color="#5A3034"/><stop offset="1" stop-color="#211318"/></radialGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop stop-color="#FFD7B9" stop-opacity=".9"/><stop offset=".55" stop-color="#E7A88F" stop-opacity=".32"/><stop offset="1" stop-color="#E7A88F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stone" x2=".65" y2="1"><stop stop-color="#E8D5C4"/><stop offset=".5" stop-color="#BEA28F"/><stop offset="1" stop-color="#6E554B"/></linearGradient>
+    <linearGradient id="amber" x2="1"><stop stop-color="#3F1E17"/><stop offset=".15" stop-color="#A8613C"/><stop offset=".34" stop-color="#D59A5E"/><stop offset=".54" stop-color="#70402E"/><stop offset=".82" stop-color="#3B1B19"/><stop offset="1" stop-color="#753E2D"/></linearGradient>
+    <linearGradient id="cap" x2="1"><stop stop-color="#0D0D0B"/><stop offset=".36" stop-color="#3D3428"/><stop offset=".6" stop-color="#181612"/><stop offset="1" stop-color="#080806"/></linearGradient>
+    <linearGradient id="label" x2=".4" y2="1"><stop stop-color="#F4E8D9"/><stop offset=".6" stop-color="#DCC8B3"/><stop offset="1" stop-color="#AE927D"/></linearGradient>
+    <linearGradient id="gold" x2="1"><stop stop-color="#7C5A33"/><stop offset=".24" stop-color="#D9BE87"/><stop offset=".54" stop-color="#F0DFB7"/><stop offset=".8" stop-color="#A98551"/><stop offset="1" stop-color="#5F4327"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+    <filter id="shadow" x="-100%" y="-60%" width="300%" height="250%"><feGaussianBlur in="SourceAlpha" stdDeviation="24"/><feOffset dx="38" dy="35"/><feComponentTransfer><feFuncA type="linear" slope=".36"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".74" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .055"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1400" height="1600" fill="url(#bg)"/>
+  <circle cx="1060" cy="230" r="460" fill="url(#sun)"/>
+  <circle cx="1010" cy="245" r="218" fill="#F2C3A4" opacity=".28"/>
+  <circle cx="1010" cy="245" r="178" fill="#F6D9C4" opacity=".2"/>
+  <path d="M0 0h370L0 740Z" fill="#FFE8D3" opacity=".06"/>
+  <path d="M1210 0h190v830L970 1000Z" fill="#140C10" opacity=".22"/>
+  <ellipse cx="680" cy="1350" rx="520" ry="96" fill="#12090C" opacity=".46" filter="url(#blur)"/>
+  <g opacity=".7">
+    <path d="M235 420c96 25 144 87 157 185-101-13-157-75-157-185Z" fill="#D18A88" opacity=".4"/>
+    <path d="M1120 610c-88 15-142 75-152 177 100-9 151-67 152-177Z" fill="#E0A18F" opacity=".34"/>
+    <path d="M310 985c91-38 166-13 208 76-91 24-160-2-208-76Z" fill="#B87573" opacity=".3"/>
+    <path d="M1115 1100c64-55 139-55 207-3-65 58-143 62-207 3Z" fill="#E2B79E" opacity=".26"/>
+  </g>
+  <path d="M238 1128h924l75 305H138Z" fill="url(#stone)"/>
+  <ellipse cx="684" cy="1128" rx="461" ry="111" fill="#D8C1AC"/>
+  <ellipse cx="684" cy="1128" rx="461" ry="111" fill="none" stroke="#FBE8D9" stroke-opacity=".36" stroke-width="3"/>
+  <g filter="url(#shadow)">
+    <rect x="594" y="260" width="220" height="216" rx="22" fill="url(#cap)"/>
+    <ellipse cx="704" cy="269" rx="110" ry="32" fill="#4A3D2D"/>
+    <ellipse cx="704" cy="266" rx="87" ry="21" fill="#17140F"/>
+    <path d="M618 285v166m37-174v183m136-174v167" stroke="#F6E3CC" stroke-opacity=".08" stroke-width="5"/>
+    <path d="M649 452h112v50H649z" fill="url(#gold)"/>
+    <path d="M572 548c0-40 30-66 72-66h115c43 0 76 26 76 66l18 590c1 58-37 92-96 92H648c-58 0-95-34-94-92l18-590Z" fill="url(#amber)"/>
+    <path d="M583 581c2-27 21-46 54-50" fill="none" stroke="#FFE3CF" stroke-opacity=".42" stroke-width="11" stroke-linecap="round"/>
+    <path d="M603 581v545" stroke="#FFDCC1" stroke-opacity=".2" stroke-width="14" stroke-linecap="round"/>
+    <path d="M810 568v575" stroke="#160D0B" stroke-opacity=".33" stroke-width="19" stroke-linecap="round"/>
+    <path d="M704 464v700c0 22-8 34-15 47" fill="none" stroke="#FFD8B8" stroke-opacity=".18" stroke-width="8"/>
+    <path d="M606 748h198v350H606z" fill="url(#label)"/>
+    <rect x="606" y="748" width="198" height="6" fill="#F5E8D5" opacity=".5"/>
+    <g transform="translate(662 800) scale(.62)" fill="#51372A">
+      <path d="M13 15h14v52h54v13H13V15Z"/>
+      <path d="M70 15h13v13H70z"/>
+    </g>
+    <text x="705" y="938" text-anchor="middle" fill="#473127" font-family="Georgia,serif" font-size="41" letter-spacing="8">LUMIRA</text>
+    <path d="M646 970h118" stroke="#8F6C4A" stroke-opacity=".5"/>
+    <text x="705" y="1012" text-anchor="middle" fill="#4D382C" font-family="Arial,sans-serif" font-size="13" letter-spacing="5">PETAL FACE OIL</text>
+    <text x="705" y="1056" text-anchor="middle" fill="#6D5648" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">ROSEHIP + SQUALANE / 30 ML</text>
+  </g>
+  <g fill="#F6E6D7" font-family="Arial,sans-serif">
+    <text x="89" y="101" font-size="16" letter-spacing="7">LUMIRA / RITUAL STUDY 04</text>
+    <text x="89" y="148" font-size="11" letter-spacing="4" opacity=".64">THE NIGHT PETAL EDITION</text>
+  </g>
+  <g transform="translate(98 1170)">
+    <rect width="3" height="195" fill="#F3DDCB" opacity=".46"/>
+    <text x="28" y="44" fill="#F7E9DC" font-family="Georgia,serif" font-size="52" font-style="italic">A drop of afterglow.</text>
+    <text x="31" y="87" fill="#F7E9DC" opacity=".58" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">BOTANICAL FACE OIL / NIGHT RITUAL</text>
+  </g>
+  <rect width="1400" height="1600" filter="url(#grain)" opacity=".6"/>
+</svg>
